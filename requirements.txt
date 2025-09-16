@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+requests
+textblob
+nltk
+google-generativeai
+groq
